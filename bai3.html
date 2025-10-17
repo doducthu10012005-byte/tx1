@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .menu{
+        width: 50%;
+        height: 50px;
+        background-color: #000;
+        text-align: center;
+    }
+    .nav li:hover .subnav{
+        display: block;
+    }
+    .nav li{
+        display: inline-block;
+        position: relative;
+    }
+    .nav li a{
+        color: #fff;
+        text-decoration: none;
+        line-height: 50px;
+        padding: 0 20px;
+        display: block;
+    }
+    .nav > li:hover > a{
+        background-color: #ccc;
+        color: red;
+    }
+    .nav .subnav{
+        display: none;
+        position: absolute;
+        background-color: #000;
+        min-width: 200px;
+    }
+    .nav .subnav li{
+        display: block;
+    }
+    .nav .subnav li:hover{
+        background-color: #ccc;
+        color: #000;
+    }
+</style>
+<body>
+    <div class="menu">
+        <ul class="nav">
+            <li><a href="">Home</a></li>
+            <li><a href="">Services</a></li>
+            <li><a href="">Name</a></li>
+            <li><a href="">Helps</a></li>
+            <li>
+                <a href="">Product</a>
+                <ul class="subnav">
+                    <li><a href="">Product1</a></li>
+                    <li><a href="">Product2</a></li>
+                    <li><a href="">Product3</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
